@@ -1,0 +1,11 @@
+{
+  "name": "homie",
+  "version": "1.0.0",
+  "description": "Find warm intros through your Homie network and draft requests grounded in real relationships.",
+  "mcpServers": {
+    "homie": {
+      "type": "http",
+      "url": "https://app.usehomie.com/mcp"
+    }
+  }
+}
